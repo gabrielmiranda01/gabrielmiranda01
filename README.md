@@ -1,16 +1,19 @@
-## Hi there 👋
+# Gabriel Miranda
 
-<!--
-**gabrielmiranda01/gabrielmiranda01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Licitações + tecnologia** — atuo com compras públicas e construo sistemas web e automações com IA para resolver problemas reais do setor.
 
-Here are some ideas to get you started:
+📍 Colombo, PR · Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu construo
+
+- **Formato Gestão** — sistema interno de gestão de licitações em produção: clientes, pregões, agenda com alertas em tempo real, faturamento, relatório mensal e mapa de concorrentes. Next.js, TypeScript e Supabase (Postgres com RLS). *(repositório privado)*
+- **[Finanças do Casal](https://github.com/gabrielmiranda01/financas-casal)** — PWA instalável de controle financeiro: lançamento rápido, dashboard por categoria, busca e projeção do mês seguinte. Next.js, TypeScript, Tailwind e Supabase. [App no ar](https://financas-casal-two-indol.vercel.app)
+- **Automações com IA** — triagem de editais no PNCP, agentes de monitoramento e fluxos com n8n.
+
+## Stack
+
+`TypeScript` `Next.js` `React` `Tailwind CSS` `Supabase` `PostgreSQL` `Python` `n8n`
+
+## Foco atual
+
+Orquestração de agentes de IA aplicada a licitações: prospecção de editais, análise de certames e relatórios — sempre com aprovação humana nas decisões.
